@@ -1,2 +1,7 @@
 # GeoDev_Lab
-This repository contains a GeoDev lab task focused on implementing technical solutions at the intersection of location data. In this section, I added libraries like Geopandas, Rasterio, Matplotlib to my repository by cloning them, which were later added, committed, and pushed back to GitHub.
+This repository contains a GeoDev lab task focused on implementing technical solutions at the intersection of location data.
+
+## Month 3: Geospatial Python Foundation 
+- week 10 : worked with libraries like pandas, geopandas and matplotlib. I also did analysis by merging layer and mapped wards layer gpkg in code 
+
+- week 11 : CRS and Spatial Operations. Reprojected to EPSG:32631 and measure facility reach
