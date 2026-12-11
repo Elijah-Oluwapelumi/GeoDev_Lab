@@ -17,12 +17,14 @@ print("Buffered :", len(reach), "facilities")
 
 joined = gpd.sjoin(facilities, wards[["ward_name", "geometry"]], how="inner", predicate="within")
 
+print(joined.head())
 
-counts = joined.groupby("ward_name").size().rename("facility_count").reset_index()
 
-wards = wards.merge(counts, on="ward_name", how="left")
+# counts = joined.groupby("ward_name").size().rename("facility_count").reset_index()
 
-wards["facility_count"] = wards["facility_count"].fillna(0).astype(int)
+# wards = wards.merge(counts, on="ward_name", how="left")
 
-print(wards[["ward_name", "facility_count"]])
-print("Total counted :", wards["facility_count"].sum(), "of", len(facilities))
+# wards["facility_count"] = wards["facility_count"].fillna(0).astype(int)
+
+# print(wards[["ward_name", "facility_count"]])
+# print("Total counted :", wards["facility_count"].sum(), "of", len(facilities))

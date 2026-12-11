@@ -1,0 +1,13 @@
+# python environment and caches
+.venv/
+__pycache__/
+*.pyc
+# Raster and archives are large : Keep them on your laptop
+# And describe them in data-notes.md
+*.tif
+*.TIF
+*.zip
+# Editor and system clutter
+.DS_Store
+Thumbs.db
+.vscode/
