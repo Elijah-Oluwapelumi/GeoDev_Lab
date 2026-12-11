@@ -5,3 +5,6 @@ This repository contains a GeoDev lab task focused on implementing technical sol
 - week 10 : worked with libraries like pandas, geopandas and matplotlib. I also did analysis by merging layer and mapped wards layer gpkg in code 
 
 - week 11 : CRS and Spatial Operations. Reprojected to EPSG:32631 and measure facility reach
+
+- week 12 : This analysis deal with using python automation to work with grid based data ( Raster data)
+
