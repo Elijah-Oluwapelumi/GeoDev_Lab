@@ -8,3 +8,4 @@ This repository contains a GeoDev lab task focused on implementing technical sol
 
 - week 12 : This analysis deal with using python automation to work with grid based data ( Raster data)
 
+- week 13 : Batch processing. my_batch.py processes CSV to Geopackage for every file in a folder and logs each run.
